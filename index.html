@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>من أجلكِ يا عائشة</title>
+    <meta name="description" content="موقع حبٍ رومانسيةٍ جميل ومليء بالدفء والخيال." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <div class="background-layer" aria-hidden="true"></div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+
+    <header class="hero section reveal">
+        <div class="hero-content">
+            <h2 class="main-signature">من باسل إلى عائشة</h2>
+            <h1>كل قصص الحب جميلة، لكن قصتنا يا عائشة هي أجملها ❤️</h1>
+            <p class="subtitle">
+                مصنوعة بكل قلبي يا عائشة، فقط لكِ.
+            </p>
+            <div class="hero-actions">
+                <a href="#timeline" class="button primary">رحلتنا</a>
+                <button class="button secondary" id="surpriseButton">انقر لمفاجأة ❤️</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="section reveal" id="gallery">
+            <div class="section-heading">
+                <p class="eyebrow">معرضنا الصغير</p>
+                <h2>لحظات ما زالت تبدو كالسحر</h2>
+            </div>
+            <div class="gallery-grid">
+                <figure class="gallery-card">
+                    <img src="us/1.jpeg" alt="ذكرى جميلة" />
+                </figure>
+                <figure class="gallery-card">
+                    <img src="us/2.jpeg" alt="ذكرى جميلة" />
+                </figure>
+                <figure class="gallery-card">
+                    <img src="us/3.jpeg" alt="ذكرى جميلة" />
+                </figure>
+                <figure class="gallery-card wide">
+                    <img src="us/4.jpeg" alt="ذكرى جميلة" />
+                </figure>
+                <figure class="gallery-card">
+                    <img src="us/5.jpeg" alt="ذكرى جميلة" />
+                </figure>
+                <figure class="gallery-card">
+                    <img src="us/6.jpeg" alt="ذكرى جميلة" />
+                </figure>
+                <figure class="gallery-card">
+                    <img src="us/7.jpeg" alt="ذكرى جميلة" />
+                </figure>
+                <figure class="gallery-card">
+                    <img src="us/8.jpeg" alt="ذكرى جميلة" />
+                </figure>
+            </div>
+        </section>
+
+        <section class="section reveal" id="timeline">
+            <div class="section-heading">
+                <p class="eyebrow">الخط الزمني للحب</p>
+                <h2>فصولنا الجميلة</h2>
+            </div>
+            <div class="timeline-grid">
+                <article class="timeline-card">
+                    <div class="timeline-icon">❤️</div>
+                    <h3>يوم التقينا</h3>
+                    <p>حين أصبح العالم أكثر ضياءً وتغير كل شيء في لحظة واحدة.</p>
+                </article>
+                <article class="timeline-card">
+                    <div class="timeline-icon">🌹</div>
+                    <h3>أول Date</h3>
+                    <p>ضحكاتٌ خفيفة، ونظراتٌ دافئة، وبدايةُ قصةٍ لا أريد أن تنتهي.</p>
+                </article>
+                <article class="timeline-card">
+                    <div class="timeline-icon">💕</div>
+                    <h3>أحب ذكرى</h3>
+                    <p>كل لحظة عادية معكِ تشعر وكأنها فيلمٌ دافئٌ لا يُنسى.</p>
+                </article>
+                <article class="timeline-card">
+                    <div class="timeline-icon">💍</div>
+                    <h3>أحلام المستقبل</h3>
+                    <p>أحلم بكل الغد الذي سنخلقه معًا، يدًا بيد، وقلبًا لقلب.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section reveal">
+            <div class="section-heading">
+                <p class="eyebrow">همساتٌ حلوة</p>
+                <h2>أقوال حبٍّ لقلبكِ</h2>
+            </div>
+            <div class="carousel" id="quoteCarousel">
+                <div class="quote-track">
+                    <blockquote class="quote active">
+                        «أنتِ يا عائشة أفضل مكان أذهب إليه عندما يزدحم قلبي بالهم».
+                    </blockquote>
+                    <blockquote class="quote">
+                        «الحب ليس شيئًا تشعرين به فقط، بل شيئًا تفعله كل يوم».
+                    </blockquote>
+                    <blockquote class="quote">
+                        «أجمل شيء يمكن أن تحتفظي به في الحياة هو بعضكما».
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <section class="section reveal interactive-section">
+            <div class="heart-stage">
+                <button class="heart-core" id="heartCore" aria-label="قلب تفاعلي">
+                    ❤
+                </button>
+                <div class="heart-halo"></div>
+            </div>
+        </section>
+
+        <section class="section reveal counter-section">
+            <div class="section-heading">
+                <p class="eyebrow">معًا منذ</p>
+                <h2>حبنا ينمو كل يوم</h2>
+            </div>
+            <div class="counter-grid">
+                <div class="counter-card"><span id="days">00</span><label>أيام</label></div>
+                <div class="counter-card"><span id="hours">00</span><label>ساعات</label></div>
+                <div class="counter-card"><span id="minutes">00</span><label>دقائق</label></div>
+                <div class="counter-card"><span id="seconds">00</span><label>ثوانٍ</label></div>
+            </div>
+        </section>
+
+        <section class="section reveal letter-section">
+            <div class="section-heading">
+                <p class="eyebrow">مذكرة خاصة</p>
+                <h2>افتح قلبي</h2>
+            </div>
+            <div class="envelope-wrap">
+                <button class="envelope" id="envelopeButton" aria-label="افتح رسالة الحب">
+                    <div class="envelope-flap"></div>
+                    <div class="envelope-body"></div>
+                    <div class="letter">
+                        <p>
+                            يا عائشة حبيبتي العزيزة، بحبك أكتر مما اقدر ان اقول. كل يوم معاكي بحس وكأني
+                            عايش حلم مش عايز اصحى منه. انتي اجمل حاجه حصلتلي، وهفضل أحبك طول عمري.
+                            بحبك يا مراتي ❤️😍 </p>
+                    </div>
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <button class="music-button" id="musicButton" aria-label="مشغل موسيقى">
+        ▶️
+    </button>
+
+    <footer class="footer">
+        <p>إلى الأبد وأبدًا ❤️</p>
+        <p>مصنوع بحب من باسل</p>
+    </footer>
+
+    <audio id="romanticAudio" loop preload="auto">
+        <source src="music/Sweet Honey.mp3" type="audio/mpeg" />
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
